@@ -1,30 +1,108 @@
-# Mathavi's Cloud & DevOps Lab
+# Mathavi Natarajan
+### Cloud & DevOps Engineer | Linux Infrastructure Specialist
 
-A responsive Astro + Tailwind CSS portfolio and technical blog with a dark/light theme switch, project pages, and GitHub Pages deployment.
+Welcome to my Cloud & DevOps Lab!
 
-## Run locally
+I'm Mathavi, an IT professional with hands-on experience in
+Linux system administration, AWS cloud infrastructure,
+Kubernetes, and DevOps technologies.
 
-1. Install Node.js 22 or later.
-2. Run `npm install`.
-3. Run `npm run dev` and open the URL printed by Astro.
-4. Run `npm run build` before deploying.
+Over the years, I've worked with enterprise Linux environments,
+cloud infrastructure, application deployments, and
+infrastructure troubleshooting.
 
-## Publish for free on GitHub Pages
+I created this repository to document my technical projects,
+explore new technologies, and share what I learn along the way.
 
-1. Create a public GitHub repository named `mathavi-cloud-devops-lab`.
-2. In `astro.config.mjs`, replace `USERNAME` in `site` with your GitHub username. If you choose a different repository name, also update `base`.
-3. Push all files to the `main` branch.
-4. In repository **Settings > Pages > Build and deployment**, select **GitHub Actions**.
-5. The included workflow deploys on pushes to `main`. Your URL will be `https://USERNAME.github.io/mathavi-cloud-devops-lab/`.
+## About Me
 
-## Customize
+My technical background includes:
 
-- Edit `src/pages/index.astro` for your introduction, skills, and contact details.
-- Edit `src/data/projects.js` to change projects; project detail pages are generated automatically.
-- Edit `src/data/posts.js` to add articles; blog pages are generated automatically. The initial blog uses structured JavaScript content for simplicity; convert to Astro Content Collections / Markdown as the blog grows.
-- Replace placeholder contact text with verified links and add your resume only when ready.
-- Do not publish secrets, customer data, or real internal infrastructure diagrams.
+- Linux administration and troubleshooting
+- Red Hat Enterprise Linux (RHEL)
+- AWS cloud infrastructure
+- Amazon EC2 and EKS
+- Kubernetes environments
+- Infrastructure migrations
+- DevOps and automation practices
+- Production infrastructure support
 
-## Notes
+I'm particularly interested in improving infrastructure
+reliability, reducing manual work through automation,
+and building practical cloud solutions.
 
-The three projects are intentionally labeled **Planned**. This starter does not claim they are completed. GitHub Pages hosting can be free for public repositories; AWS infrastructure would be a later, separate project.
+## My Cloud & DevOps Projects
+
+I'm currently developing and documenting projects
+covering different areas of cloud and DevOps engineering.
+
+### 1. AWS Infrastructure Automation with Terraform
+Status: Planned
+
+Building AWS infrastructure using Terraform,
+including networking, compute resources,
+and infrastructure automation.
+
+### 2. CI/CD Pipeline with GitHub Actions
+Status: In Progress
+
+Implementing an automated pipeline to build,
+validate, and deploy my portfolio website.
+
+### 3. Kubernetes Deployment on AWS EKS
+Status: Planned
+
+Exploring containerized application deployments
+using Kubernetes, Helm, and AWS EKS.
+
+### 4. Linux Administration & Automation
+Status: Planned
+
+Documenting Linux administration tasks,
+automation scripts, and troubleshooting scenarios.
+
+## Technical Skills
+
+**Cloud:** AWS, EC2, EKS, VPC, IAM
+
+**Operating Systems:** RHEL, Linux
+
+**Containers & Orchestration:** Docker, Kubernetes
+
+**Infrastructure as Code:** Terraform
+
+**Automation:** Bash, Ansible
+
+**CI/CD:** GitHub Actions, Jenkins
+
+**Version Control:** Git, GitHub
+
+## Technical Blog
+
+Along with my projects, I'm planning to share
+technical articles covering:
+
+- Linux administration and troubleshooting
+- AWS infrastructure
+- Terraform automation
+- Kubernetes
+- CI/CD pipelines
+- Infrastructure migration experiences
+
+My goal is to document practical implementations,
+including challenges encountered and lessons learned.
+
+## Portfolio Website
+
+I'm building my personal portfolio to showcase
+my projects and technical documentation.
+
+Website:
+https://mathavi-natarajan.github.io/mathavi-cloud-devops-lab/
+
+## Connect
+
+GitHub:
+https://github.com/mathavi-natarajan
+
+Thanks for visiting my Cloud & DevOps Lab!
