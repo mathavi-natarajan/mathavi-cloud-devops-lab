@@ -1,108 +1,109 @@
-# Mathavi Natarajan
-### Cloud & DevOps Engineer | Linux Infrastructure Specialist
+# Mathavi's Cloud & DevOps Lab
 
-Welcome to my Cloud & DevOps Lab!
+A personal portfolio and technical blog where I document practical cloud engineering, automation, platform work, and lessons learned from infrastructure projects.
 
-I'm Mathavi, an IT professional with hands-on experience in
-Linux system administration, AWS cloud infrastructure,
-Kubernetes, and DevOps technologies.
+I'm **Mathavi Natarajan**. My background spans **AWS, Microsoft Azure, enterprise Linux, Kubernetes, infrastructure as code, and CI/CD**. I built this lab to share useful technical write-ups and develop new hands-on projects outside client environments.
 
-Over the years, I've worked with enterprise Linux environments,
-cloud infrastructure, application deployments, and
-infrastructure troubleshooting.
+## My background
 
-I created this repository to document my technical projects,
-explore new technologies, and share what I learn along the way.
+Some of the work I've been involved in includes:
 
-## About Me
+- **Amazon EKS upgrades:** Upgrading EKS environments with Terraform and running upgrade jobs through Jenkins pipelines.
+- **Jenkins deployments:** Using Groovy-based Jenkins pipelines for website deployments.
+- **Terraform upgrades:** Working on Terraform version upgrades and related infrastructure changes.
+- **Amazon RDS:** Performing RDS upgrade work using AWS Blue/Green Deployments.
+- **Microsoft Azure:** Managing Azure cloud infrastructure and contributing to platform engineering activities.
+- **Azure DevOps:** Working with CI/CD pipelines and deployments.
+- **Linux:** Administering and troubleshooting RHEL/Linux systems, including upgrade and migration work.
 
-My technical background includes:
+These are summaries of professional experience, **not claims that client source code or infrastructure is published here**.
 
-- Linux administration and troubleshooting
-- Red Hat Enterprise Linux (RHEL)
-- AWS cloud infrastructure
-- Amazon EC2 and EKS
-- Kubernetes environments
-- Infrastructure migrations
-- DevOps and automation practices
-- Production infrastructure support
+## What you'll find in this lab
 
-I'm particularly interested in improving infrastructure
-reliability, reducing manual work through automation,
-and building practical cloud solutions.
+- **Technical case studies:** Sanitized explanations of real engineering problems, approaches, checks, and lessons learned.
+- **Hands-on projects:** Independently recreated labs with source code and deployment instructions.
+- **Technical blog:** Practical notes on AWS, Azure, Linux, Kubernetes, Terraform, and CI/CD.
 
-## My Cloud & DevOps Projects
+## Case studies I plan to write
 
-I'm currently developing and documenting projects
-covering different areas of cloud and DevOps engineering.
+| Topic | What I plan to cover | Publication status |
+| --- | --- | --- |
+| EKS upgrade with Terraform and Jenkins | Planning, pipeline stages, upgrade checks, validation | Planned write-up; based on professional experience |
+| Jenkins/Groovy website deployment | Build and deployment flow, Jenkinsfile structure, verification | Planned recreated example; based on professional experience |
+| Amazon RDS Blue/Green upgrade | Preparation, testing, switchover considerations, validation | Planned write-up; based on professional experience |
+| Terraform version upgrade | Version compatibility, provider checks, state precautions, testing | Planned write-up; based on professional experience |
+| Azure infrastructure and Azure DevOps | Cloud operations, CI/CD deployment patterns, platform engineering lessons | Planned write-up; based on professional experience |
+| RHEL upgrades and troubleshooting | Upgrade preparation, troubleshooting, post-upgrade checks | Planned write-up; based on professional experience |
 
-### 1. AWS Infrastructure Automation with Terraform
-Status: Planned
+## Personal project roadmap
 
-Building AWS infrastructure using Terraform,
-including networking, compute resources,
-and infrastructure automation.
+| Project | Technologies | Status |
+| --- | --- | --- |
+| This portfolio and its deployment workflow | Astro, Tailwind CSS, GitHub Actions, GitHub Pages | In progress |
+| AWS infrastructure automation lab | AWS, Terraform | Planned |
+| Azure infrastructure automation lab | Azure, Terraform | Planned |
+| Kubernetes application deployment lab | Kubernetes, Amazon EKS | Planned |
+| Linux automation exercises | RHEL, Bash | Planned |
 
-### 2. CI/CD Pipeline with GitHub Actions
-Status: In Progress
+As each project is completed, I'll add architecture diagrams, implementation notes, validation evidence, source code, and lessons learned. Project pages currently marked **Planned** are not completed deployments.
 
-Implementing an automated pipeline to build,
-validate, and deploy my portfolio website.
+## Website stack
 
-### 3. Kubernetes Deployment on AWS EKS
-Status: Planned
+This portfolio is built with:
 
-Exploring containerized application deployments
-using Kubernetes, Helm, and AWS EKS.
+- **Astro** for the static site
+- **Tailwind CSS** for styling
+- **JavaScript** for the initial project and blog content
+- **GitHub** for source control
+- **GitHub Actions** for the deployment workflow
+- **GitHub Pages** for the intended initial hosting
 
-### 4. Linux Administration & Automation
-Status: Planned
+The website includes a homepage, project pages, a technical blog, and a dark/light theme switch.
 
-Documenting Linux administration tasks,
-automation scripts, and troubleshooting scenarios.
+## Run locally
 
-## Technical Skills
+Install Node.js 22 or later, then run:
 
-**Cloud:** AWS, EC2, EKS, VPC, IAM
+```bash
+npm install
+npm run dev
+```
 
-**Operating Systems:** RHEL, Linux
+To check the production build:
 
-**Containers & Orchestration:** Docker, Kubernetes
+```bash
+npm run build
+```
 
-**Infrastructure as Code:** Terraform
+## Publish with GitHub Pages
 
-**Automation:** Bash, Ansible
+1. In `astro.config.mjs`, set `site` to `https://mathavi-natarajan.github.io` and keep `base` as `/mathavi-cloud-devops-lab`.
+2. Push changes to `main`.
+3. In **Settings > Pages**, select **GitHub Actions** as the deployment source.
+4. Check **Actions** and confirm the workflow succeeds.
 
-**CI/CD:** GitHub Actions, Jenkins
-
-**Version Control:** Git, GitHub
-
-## Technical Blog
-
-Along with my projects, I'm planning to share
-technical articles covering:
-
-- Linux administration and troubleshooting
-- AWS infrastructure
-- Terraform automation
-- Kubernetes
-- CI/CD pipelines
-- Infrastructure migration experiences
-
-My goal is to document practical implementations,
-including challenges encountered and lessons learned.
-
-## Portfolio Website
-
-I'm building my personal portfolio to showcase
-my projects and technical documentation.
-
-Website:
+**Intended website address (once deployed):**  
 https://mathavi-natarajan.github.io/mathavi-cloud-devops-lab/
+
+## Repository layout
+
+```text
+src/
+  data/       Project and blog content
+  layouts/    Shared page layout
+  pages/      Homepage, projects, and blog
+  styles/     Site styles
+.github/
+  workflows/  GitHub Pages deployment workflow
+```
+
+## A note on client work
+
+Professional experience is described at a high level. Any examples based on client projects will be **recreated or sanitized** to avoid exposing credentials, internal architecture, confidential code, or customer information.
 
 ## Connect
 
-GitHub:
-https://github.com/mathavi-natarajan
+- [GitHub profile](https://github.com/mathavi-natarajan)
+- [Portfolio repository](https://github.com/mathavi-natarajan/mathavi-cloud-devops-lab)
 
-Thanks for visiting my Cloud & DevOps Lab!
+This is an evolving lab. I'll update it as I publish and validate new work.
