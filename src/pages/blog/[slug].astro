@@ -1,0 +1,4 @@
+---
+import Layout from '../../layouts/Layout.astro';import {posts} from '../../data/posts.js';export function getStaticPaths(){return posts.map(post=>({params:{slug:post.slug},props:{post}}))}const {post}=Astro.props;
+---
+<Layout title={`${post.title} | Mathavi's DevOps Lab`}><article class="wrap section prose"><div class="eyebrow">{post.category} · {post.date}</div><h1>{post.title}</h1><p class="lead">{post.excerpt}</p>{post.body.map(paragraph=><p>{paragraph}</p>)}</article></Layout>

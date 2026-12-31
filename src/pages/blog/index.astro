@@ -1,0 +1,4 @@
+---
+import Layout from '../../layouts/Layout.astro';import {posts} from '../../data/posts.js';const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+---
+<Layout title="Technical Blog | Mathavi's Cloud & DevOps Lab"><div class="wrap section"><div class="eyebrow">Engineering notes</div><h2>Technical blog</h2><p class="sub">Practical notes on Linux, AWS, automation, Kubernetes, and CI/CD.</p><div class="grid">{posts.map(p=><article class="card"><div class="status">{p.date} · {p.category}</div><h3>{p.title}</h3><p>{p.excerpt}</p><a href={`${base}/blog/${p.slug}/`}>Read article →</a></article>)}</div></div></Layout>

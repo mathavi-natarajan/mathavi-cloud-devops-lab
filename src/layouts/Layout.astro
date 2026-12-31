@@ -1,0 +1,8 @@
+---
+import '../styles/global.css';
+const { title = "Mathavi's Cloud & DevOps Lab", description = 'Hands-on cloud infrastructure, automation, and engineering notes.' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const links = [['Home','/'],['About','/#about'],['Skills','/#skills'],['Projects','/projects/'],['Blog','/blog/'],['Contact','/#contact']];
+const href = (p) => `${base}${p}`;
+---
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="description" content={description}/><title>{title}</title><script is:inline>try{if(localStorage.getItem('theme')==='dark'||(!localStorage.getItem('theme')&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script></head><body><a class="skip" href="#main">Skip to content</a><header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href={href('/')}>☁ Mathavi's DevOps Lab</a><div class="navlinks">{links.map(([label,path])=><a href={href(path)}>{label}</a>)}<button id="theme-toggle" type="button" aria-label="Toggle dark and light theme">◐ Theme</button></div></nav></header><main id="main"><slot /></main><footer class="footer"><div class="wrap">© {new Date().getFullYear()} Mathavi Natarajan · Built with Astro · <a href={href('/blog/')}>Engineering notes</a></div></footer><script is:inline>document.getElementById('theme-toggle')?.addEventListener('click',()=>{const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme',dark?'dark':'light')}catch(e){}});</script></body></html>

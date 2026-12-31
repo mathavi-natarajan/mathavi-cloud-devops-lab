@@ -1,0 +1,6 @@
+---
+import Layout from '../../layouts/Layout.astro';import {projects} from '../../data/projects.js';
+export function getStaticPaths(){return projects.map(project=>({params:{slug:project.slug},props:{project}}))}
+const {project}=Astro.props;
+---
+<Layout title={`${project.title} | Mathavi's DevOps Lab`}><article class="wrap section prose"><div class="eyebrow">Project · {project.status}</div><h1>{project.title}</h1><p class="lead">{project.summary}</p><div>{project.tags.map(t=><span class="badge">{t}</span>)}</div><div class="callout"><strong>Work in progress:</strong> This is a project plan, not a claim of a completed deployment. Screenshots and repository links will be added after validation.</div><h2>Objective</h2><p>Build a reproducible, documented lab that demonstrates the tools and decisions behind this project.</p><h2>Implementation checklist</h2><ul><li>Define requirements and architecture.</li><li>Provision an isolated lab environment.</li><li>Implement and test the deployment.</li><li>Document commands, screenshots, and failure scenarios.</li><li>Destroy billable cloud resources after testing.</li></ul><h2>Evidence to publish</h2><p>Architecture diagram, GitHub repository, test results, security considerations, and lessons learned.</p></article></Layout>
